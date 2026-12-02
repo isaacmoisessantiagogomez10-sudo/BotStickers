@@ -1,0 +1,10 @@
+auth_qr/
+session/
+node_modules/
+temp/
+backups/
+sticker-ai/
+.env
+.env.*
+*.log
+*.tar.gz
